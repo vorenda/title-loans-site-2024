@@ -1,0 +1,210 @@
+{
+  "stateAbbr": "FL",
+  "stateFull": "Florida",
+  "slug": "florida",
+  "isLegal": true,
+  "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+  "regulatoryUrl": "https://www.flofr.gov",
+  "contactPhone": "(850) 487-9687",
+  "licenseRequired": "Title Loan Lender License (Ch. 537) or Consumer Finance License (Ch. 516)",
+  "legalFramework": "Florida Statutes Chapter 537 (Title Loan Act) and Chapter 516 (Consumer Finance)",
+
+  "rateCaps": {
+    "description": "Florida has tiered interest rate caps based on loan amount",
+    "applyDate": "Current as of 2024",
+    "citation": "Florida Statutes Chapter 537 and Chapter 516",
+    "structure": "Tiered rates provide stronger protection for smaller loans"
+  },
+
+  "loanLimits": {
+    "minimum": "No state minimum",
+    "maximum": "$25,000 under Chapter 516",
+    "typical": "Based on vehicle value and borrower qualifications",
+    "notes": "Chapter 537 governs smaller title loans; Chapter 516 applies to larger consumer finance loans"
+  },
+
+  "termLimits": {
+    "minimum": "30 days",
+    "maximum": "No state maximum",
+    "typical": "30 days (extendable by mutual consent)",
+    "notes": "Chapter 537 title loans typically have 30-day terms with extension options"
+  },
+
+  "rateStructure": [
+    {
+      "loanAmount": "$0 - $2,000",
+      "maxRate": "30% per annum",
+      "citation": "Florida Statutes Chapter 537 and 516"
+    },
+    {
+      "loanAmount": "$2,000 - $3,000",
+      "maxRate": "24% per annum",
+      "citation": "Florida Statutes Chapter 516"
+    },
+    {
+      "loanAmount": "$3,000+",
+      "maxRate": "18% per annum",
+      "citation": "Florida Statutes Chapter 516"
+    }
+  ],
+
+  "fees": {
+    "maxOriginationFee": "$25 for credit investigation",
+    "maxLatePaymentFee": "$15 monthly or $7.50 semimonthly (after 10-day grace)",
+    "maxNSFFee": "Greater of $20 or actual bank charge",
+    "maxPrepaymentPenalty": "None",
+    "citation": "Florida Statutes Chapter 537 and 516"
+  },
+
+  "requiredDisclosures": [
+    "Total cost of loan in dollars and APR",
+    "Complete payment schedule with all fees",
+    "Interest rate tier applicable to loan amount",
+    "Consequences of default and repossession",
+    "10-day notice requirement before vehicle sale",
+    "Right to reclaim vehicle before sale",
+    "Surplus return timeline (30 days)",
+    "OFR license number and contact information"
+  ],
+
+  "consumerProtections": [
+    "Tiered rate caps with 30% maximum on first $2,000",
+    "No prepayment penalties allowed",
+    "10-day written notice required before vehicle sale",
+    "Surplus from vehicle sale returned within 30 days",
+    "Right to reclaim vehicle before sale by paying balance",
+    "45-day storage requirement for personal property in vehicle",
+    "Simple interest only - no capitalized interest",
+    "No limit on number of extensions (but rate cannot exceed original)",
+    "OFR licensing ensures regulatory oversight"
+  ],
+
+  "prohibitedPractices": [
+    "Charging more than tiered rate caps",
+    "Imposing prepayment penalties",
+    "Capitalizing or compounding interest",
+    "Selling vehicle without 10-day written notice",
+    "Keeping surplus proceeds from vehicle sale",
+    "Operating without valid OFR license",
+    "Failing to provide required disclosures",
+    "Not storing personal property from repossessed vehicle"
+  ],
+
+  "repossessionRules": {
+    "allowed": true,
+    "noticeRequired": "Yes - written notice before repossession per Chapter 537",
+    "saleNotice": "10 days advance written notice before selling vehicle",
+    "rightToReclaim": "Yes - borrower can reclaim before sale by paying balance plus costs",
+    "surplusReturn": "Within 30 days after vehicle sale",
+    "personalProperty": "45-day storage requirement",
+    "citation": "Florida Statutes Chapter 537"
+  },
+
+  "rollovers": {
+    "allowed": true,
+    "limit": "No limit on number of extensions",
+    "restrictions": "Interest cannot exceed original contracted rate",
+    "mutualConsent": "Extensions require mutual consent of both parties",
+    "citation": "Florida Statutes Chapter 537"
+  },
+
+  "cityPageContent": {
+    "headline": "Understanding Title Loan Laws in Florida",
+    "subheading": "Tiered Rate Protections for {{city}} Residents",
+    "intro": "If you're considering a title loan in {{city}}, Florida, you're protected by the Florida Office of Financial Regulation (OFR), which enforces two regulatory frameworks: Chapter 537 (Title Loan Act) for smaller loans and Chapter 516 (Consumer Finance) for larger loans. Both provide important consumer protections.",
+    "keyProtections": [
+      "30% APR cap on first $2,000 of loan",
+      "24% APR cap on amounts from $2,000-$3,000",
+      "18% APR cap on amounts over $3,000",
+      "No prepayment penalties allowed",
+      "10-day notice before vehicle can be sold",
+      "Surplus from sale returned within 30 days",
+      "All lenders must be OFR licensed"
+    ],
+    "whatToKnow": [
+      {
+        "title": "Tiered Rate Protection",
+        "content": "Florida uses tiered interest rate caps that provide stronger protection for smaller loans. The first $2,000 is capped at 30% APR, amounts from $2,000-$3,000 at 24% APR, and amounts over $3,000 at 18% APR."
+      },
+      {
+        "title": "30-Day Term with Extensions",
+        "content": "Most title loans in {{city}} under Chapter 537 have a 30-day initial term. Extensions are allowed by mutual consent, but the interest rate cannot exceed the originally contracted rate."
+      },
+      {
+        "title": "Licensing Requirements",
+        "content": "Every title lender in {{city}} must be licensed by the Florida Office of Financial Regulation. Verify your lender's license at www.flofr.gov or call (850) 487-9687."
+      },
+      {
+        "title": "No Prepayment Penalties",
+        "content": "Florida law prohibits prepayment penalties on title loans. You have the right to pay off your loan early without additional fees."
+      },
+      {
+        "title": "Simple Interest Only",
+        "content": "Florida prohibits capitalized or compounded interest on title loans. Interest must be simple interest calculated on the loan principal."
+      },
+      {
+        "title": "Repossession Notice Requirements",
+        "content": "If you default, the lender must provide written notice before repossessing your vehicle. Before selling the vehicle, they must give you 10 days advance written notice, giving you time to reclaim it by paying the balance plus costs."
+      },
+      {
+        "title": "Surplus Returned to You",
+        "content": "If your vehicle is sold for more than you owe, the lender must return the surplus to you within 30 days. Personal property left in the vehicle must be stored for 45 days."
+      },
+      {
+        "title": "Late Payment Grace Period",
+        "content": "Late fees cannot be charged until 10 days after payment is due. Maximum late fee is $15 monthly or $7.50 semimonthly."
+      }
+    ],
+    "verifyLicense": {
+      "heading": "Always Verify Your Lender",
+      "content": "Before signing any title loan agreement in {{city}}, verify the lender is licensed:",
+      "steps": [
+        "Visit https://www.flofr.gov",
+        "Search the licensee database",
+        "Confirm lender holds Title Loan License (Ch. 537) or Consumer Finance License (Ch. 516)",
+        "Verify license is active and in good standing",
+        "Report unlicensed lenders to OFR at (850) 487-9687"
+      ]
+    },
+    "redFlags": [
+      "Lender refuses to provide OFR license number",
+      "Interest rate higher than tiered caps",
+      "Prepayment penalties mentioned in contract",
+      "Compounded or capitalized interest charged",
+      "No written agreement provided",
+      "Pressure to sign without reviewing documents",
+      "No disclosure of total loan costs and APR"
+    ]
+  },
+
+  "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. This content does not constitute legal or financial advice. Always consult with a licensed attorney or financial advisor before making any borrowing decisions. Contact the Florida Office of Financial Regulation at (850) 487-9687 or visit www.flofr.gov for the most accurate and up-to-date regulatory information.",
+
+  "lastUpdated": "2024-12-02",
+  "lastVerified": "2024-12-02",
+
+  "researchSources": [
+    {
+      "source": "Florida Office of Financial Regulation (OFR)",
+      "url": "https://www.flofr.gov",
+      "type": "Primary Regulatory Authority"
+    },
+    {
+      "source": "Florida Statutes Chapter 537",
+      "citation": "Title Loan Act",
+      "type": "State Statute"
+    },
+    {
+      "source": "Florida Statutes Chapter 516",
+      "citation": "Consumer Finance",
+      "type": "State Statute"
+    },
+    {
+      "source": "Florida Attorney General Consumer Protection",
+      "type": "Consumer Protection Authority"
+    },
+    {
+      "source": "Consumer Federation of America",
+      "type": "Consumer Advocacy Research"
+    }
+  ]
+}

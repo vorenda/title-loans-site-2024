@@ -1,0 +1,216 @@
+{
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2024-12-02",
+  "totalStatesResearched": 2,
+  "researchMethodology": "Primary sources (state regulatory agencies), state statutes, and verified industry analyses",
+  "ymylCompliance": true,
+  "disclaimerRequired": true,
+
+  "summary": {
+    "statesResearched": ["California", "Florida"],
+    "permissiveStates": [],
+    "moderateStates": ["Florida"],
+    "strictStates": ["California"],
+    "prohibitedStates": [],
+    "apprCapRange": {
+      "lowest": "18% (Florida - amounts over $3,000)",
+      "highest": "30% (California statewide; Florida - first $2,000)"
+    }
+  },
+
+  "states": {
+    "CA": {
+      "stateFull": "California",
+      "isLegal": true,
+      "regulationLevel": "Strict",
+      "regulatoryBody": "Department of Financial Protection and Innovation (DFPI)",
+      "contactPhone": "(866) 275-2677",
+      "website": "https://dfpi.ca.gov",
+      "licenseRequired": "California Financing Law License (CFL)",
+      "maxAPR": "30% per annum",
+      "minLoanAmount": "$2,500",
+      "prepaymentPenalty": "Prohibited",
+      "keyProtections": [
+        "30% APR cap",
+        "$2,500 minimum loan amount",
+        "No prepayment penalties",
+        "Licensed lenders only",
+        "Full cost disclosure required"
+      ],
+      "complianceFile": "compliance-ca.json"
+    },
+    "FL": {
+      "stateFull": "Florida",
+      "isLegal": true,
+      "regulationLevel": "Moderate",
+      "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+      "contactPhone": "(850) 487-9687",
+      "website": "https://www.flofr.gov",
+      "licenseRequired": "Title Loan License (Ch. 537) or Consumer Finance License (Ch. 516)",
+      "maxAPR": "Tiered: 30% (0-$2K), 24% ($2K-$3K), 18% ($3K+)",
+      "minLoanAmount": "No minimum",
+      "prepaymentPenalty": "Prohibited",
+      "keyProtections": [
+        "Tiered APR caps (18-30%)",
+        "No prepayment penalties",
+        "Simple interest only",
+        "10-day notice before vehicle sale",
+        "Surplus returned within 30 days",
+        "45-day personal property storage"
+      ],
+      "complianceFile": "compliance-fl.json"
+    }
+  },
+
+  "comparisonTable": [
+    {
+      "feature": "Legal Status",
+      "CA": "Legal (Regulated)",
+      "FL": "Legal (Regulated)"
+    },
+    {
+      "feature": "APR Cap",
+      "CA": "30% flat rate",
+      "FL": "30% (0-$2K), 24% ($2K-$3K), 18% ($3K+)"
+    },
+    {
+      "feature": "Minimum Loan",
+      "CA": "$2,500",
+      "FL": "No minimum"
+    },
+    {
+      "feature": "Typical Term",
+      "CA": "24-44 months",
+      "FL": "30 days (extendable)"
+    },
+    {
+      "feature": "Prepayment Penalty",
+      "CA": "Prohibited",
+      "FL": "Prohibited"
+    },
+    {
+      "feature": "License Required",
+      "CA": "Yes - CFL License",
+      "FL": "Yes - Ch. 537 or 516 License"
+    },
+    {
+      "feature": "Regulatory Body",
+      "CA": "DFPI",
+      "FL": "OFR"
+    },
+    {
+      "feature": "Origination Fee",
+      "CA": "$75 max (loans over $2,500)",
+      "FL": "$25 max (credit investigation)"
+    },
+    {
+      "feature": "Late Fee",
+      "CA": "Per loan agreement",
+      "FL": "$15 monthly/$7.50 semimonthly (after 10 days)"
+    },
+    {
+      "feature": "NSF Fee",
+      "CA": "Per loan agreement",
+      "FL": "Greater of $20 or actual charge"
+    },
+    {
+      "feature": "Repossession Notice",
+      "CA": "Written notice required",
+      "FL": "Written notice required"
+    },
+    {
+      "feature": "Sale Notice",
+      "CA": "Per loan agreement",
+      "FL": "10 days advance written notice"
+    },
+    {
+      "feature": "Surplus Return",
+      "CA": "Per loan agreement",
+      "FL": "Within 30 days"
+    },
+    {
+      "feature": "Interest Type",
+      "CA": "Per loan agreement",
+      "FL": "Simple interest only"
+    },
+    {
+      "feature": "Rollovers/Extensions",
+      "CA": "Per loan agreement",
+      "FL": "Allowed (rate cannot exceed original)"
+    }
+  ],
+
+  "keyFindings": {
+    "rateCaps": {
+      "finding": "Both states cap APR at 30% or lower",
+      "detail": "California uses a flat 30% cap, while Florida uses tiered rates (30%, 24%, 18%) based on loan amount, providing stronger protection for larger loans."
+    },
+    "minimumLoan": {
+      "finding": "Only California has a minimum loan requirement",
+      "detail": "California requires title loans to be at least $2,500 to ensure consumer protection standards are met. Florida has no minimum."
+    },
+    "loanTerms": {
+      "finding": "Dramatically different term structures",
+      "detail": "California title loans typically run 24-44 months with installment payments. Florida title loans under Chapter 537 are typically 30-day short-term loans with extension options."
+    },
+    "prepaymentPenalties": {
+      "finding": "Both states prohibit prepayment penalties",
+      "detail": "California explicitly prohibits prepayment penalties under Section 22307.5. Florida also prohibits them under both Chapter 537 and 516."
+    },
+    "consumerProtections": {
+      "finding": "Both states require licensing and disclosures",
+      "detail": "California (DFPI) and Florida (OFR) both mandate lender licensing and comprehensive cost disclosures to protect consumers."
+    },
+    "repossessionRules": {
+      "finding": "Florida provides more specific repossession protections",
+      "detail": "Florida requires 10-day written notice before vehicle sale, surplus return within 30 days, and 45-day personal property storage. California requires notice but with less specific timelines."
+    }
+  },
+
+  "cityPageUsage": {
+    "purpose": "Provide substantive, state-specific YMYL content for city pages",
+    "implementation": "Use city_page_content section from state compliance files",
+    "antiDoorwayStrategy": "State compliance sections make each city page unique and substantive",
+    "seoValue": "Demonstrates E-E-A-T (Expertise, Authoritativeness, Trustworthiness) for YMYL content",
+    "userValue": "Helps users understand their legal rights and protections before borrowing"
+  },
+
+  "globalDisclaimer": "The information in these compliance files is for general educational purposes only and may not reflect the most current legal developments. State laws and regulations change frequently. This content does not constitute legal or financial advice. Always consult with a licensed attorney or financial advisor before making any borrowing decisions. Contact your state's regulatory authority for the most accurate and up-to-date information.",
+
+  "regulatoryContacts": {
+    "CA": {
+      "agency": "Department of Financial Protection and Innovation (DFPI)",
+      "phone": "(866) 275-2677",
+      "website": "https://dfpi.ca.gov",
+      "verifyLicense": "https://dfpi.ca.gov/verify-a-license/"
+    },
+    "FL": {
+      "agency": "Florida Office of Financial Regulation (OFR)",
+      "phone": "(850) 487-9687",
+      "website": "https://www.flofr.gov",
+      "verifyLicense": "https://www.flofr.gov (Licensee Database)"
+    }
+  },
+
+  "researchSources": [
+    {
+      "state": "CA",
+      "sources": [
+        "California Department of Financial Protection and Innovation (DFPI)",
+        "California Financial Code Division 9 (Sections 22000-22780)",
+        "California Finance Code Sections 22303, 22304, 22304.5, 22307.5",
+        "CarsDirect California Title Loan Analysis (April 2024)"
+      ]
+    },
+    {
+      "state": "FL",
+      "sources": [
+        "Florida Office of Financial Regulation (OFR)",
+        "Florida Statutes Chapter 537 (Title Loan Act)",
+        "Florida Statutes Chapter 516 (Consumer Finance)",
+        "Florida Attorney General Consumer Protection",
+        "Consumer Federation of America"
+      ]
+    }
+  ]
+}

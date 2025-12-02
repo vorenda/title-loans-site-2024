@@ -1,0 +1,176 @@
+{
+  "stateAbbr": "CA",
+  "stateFull": "California",
+  "slug": "california",
+  "isLegal": true,
+  "regulatoryBody": "Department of Financial Protection and Innovation (DFPI)",
+  "regulatoryUrl": "https://dfpi.ca.gov",
+  "verificationUrl": "https://dfpi.ca.gov/verify-a-license/",
+  "contactPhone": "(866) 275-2677",
+  "licenseRequired": "California Financing Law License (CFL)",
+  "legalFramework": "California Financial Code Division 9 (Sections 22000-22780)",
+
+  "rateCaps": {
+    "maxAPR": "30% per annum",
+    "applyDate": "Current as of 2024",
+    "citation": "California Finance Code Sections 22303, 22304, 22304.5",
+    "description": "California caps interest rates at 30% APR for title loans, providing strong consumer protection"
+  },
+
+  "loanLimits": {
+    "minimum": "$2,500",
+    "maximum": "Up to vehicle fair market value",
+    "citation": "California Finance Code Section 22304.5",
+    "notes": "Title loans under $2,500 are not permitted under California Financing Law"
+  },
+
+  "termLimits": {
+    "minimum": "No state minimum",
+    "maximum": "No state maximum",
+    "typical": "24 to 44 months",
+    "notes": "Loan terms vary by lender but typically range from 24-44 months for manageable payments"
+  },
+
+  "rateStructure": [
+    {
+      "loanAmount": "$2,500+",
+      "maxRate": "30% APR",
+      "citation": "California Finance Code Section 22304.5"
+    }
+  ],
+
+  "fees": {
+    "maxOriginationFee": "$75 for loans over $2,500",
+    "maxPrepaymentPenalty": "None - prohibited by law",
+    "maxRepossessionFee": "$500 to licensed repossession agencies",
+    "citation": "California Finance Code Sections 22202, 22305, 22307.5"
+  },
+
+  "requiredDisclosures": [
+    "Total loan cost in dollars and as APR",
+    "Complete payment schedule with all fees itemized",
+    "Consequences of default and vehicle repossession",
+    "DFPI license number and contact information",
+    "Right to prepay loan without penalty",
+    "Vehicle fair market value used for loan calculation"
+  ],
+
+  "consumerProtections": [
+    "30% APR cap provides strong rate protection",
+    "No prepayment penalties allowed (Section 22307.5)",
+    "Mandatory licensing ensures regulatory oversight",
+    "Required disclosure of all loan costs before signing",
+    "Written notice required before repossession",
+    "Borrower can verify lender license online"
+  ],
+
+  "prohibitedPractices": [
+    "Charging more than 30% APR on title loans",
+    "Imposing prepayment penalties",
+    "Making title loans under $2,500 minimum",
+    "Operating without valid DFPI license",
+    "Failing to provide required disclosures",
+    "Repossession without proper notice"
+  ],
+
+  "repossessionRules": {
+    "allowed": true,
+    "noticeRequired": "Yes - written notice before repossession",
+    "gracePeriod": "Per loan agreement terms",
+    "rightToRedeem": "Yes - borrower can reclaim vehicle by paying balance plus costs",
+    "maxFees": "$500 to licensed repossession agencies",
+    "citation": "California Finance Code Section 22202(e)"
+  },
+
+  "cityPageContent": {
+    "headline": "Understanding Title Loan Laws in California",
+    "subheading": "Strong Consumer Protections for {{city}} Residents",
+    "intro": "If you're considering a title loan in {{city}}, California, you're protected by some of the strongest consumer lending laws in the nation. The California Department of Financial Protection and Innovation (DFPI) enforces strict regulations to ensure fair lending practices.",
+    "keyProtections": [
+      "30% APR cap on all title loans",
+      "$2,500 minimum loan amount requirement",
+      "All lenders must hold valid DFPI license",
+      "Zero prepayment penalties allowed",
+      "Full cost disclosure required before signing",
+      "Online license verification available"
+    ],
+    "whatToKnow": [
+      {
+        "title": "Rate Protection",
+        "content": "California law caps title loan interest at 30% APR, significantly lower than many other states. This protects {{city}} borrowers from predatory triple-digit interest rates."
+      },
+      {
+        "title": "Minimum Loan Amount",
+        "content": "Title loans in California must be at least $2,500. This ensures the loan structure complies with consumer protection standards under the California Financing Law."
+      },
+      {
+        "title": "Licensing Requirements",
+        "content": "Every title lender operating in {{city}} must be licensed by the DFPI. Before signing any agreement, verify the lender's license at dfpi.ca.gov or call (866) 275-2677."
+      },
+      {
+        "title": "No Prepayment Penalties",
+        "content": "California law (Section 22307.5) prohibits prepayment penalties on title loans. If you can pay off your loan early, the lender cannot charge you extra fees."
+      },
+      {
+        "title": "Required Disclosures",
+        "content": "Lenders must provide complete disclosure of all costs, including the total loan amount, APR, payment schedule, and consequences of default before you sign."
+      },
+      {
+        "title": "Repossession Rules",
+        "content": "If you default, the lender must provide written notice before repossessing your vehicle. Repossession fees are capped at $500 to licensed agencies."
+      }
+    ],
+    "verifyLicense": {
+      "heading": "Always Verify Your Lender",
+      "content": "Before signing any title loan agreement in {{city}}, verify the lender is licensed:",
+      "steps": [
+        "Visit https://dfpi.ca.gov/verify-a-license/",
+        "Search for the lender's business name",
+        "Confirm their license is active and in good standing",
+        "Report unlicensed lenders to DFPI immediately"
+      ]
+    },
+    "redFlags": [
+      "Lender refuses to provide license number",
+      "APR higher than 30%",
+      "Prepayment penalties mentioned in contract",
+      "Loan amount under $2,500",
+      "Pressure to sign without reviewing documents",
+      "No written disclosure of total loan costs"
+    ]
+  },
+
+  "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. This content does not constitute legal or financial advice. Always consult with a licensed attorney or financial advisor before making any borrowing decisions. Contact the California Department of Financial Protection and Innovation at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date regulatory information.",
+
+  "lastUpdated": "2024-12-02",
+  "lastVerified": "2024-12-02",
+
+  "researchSources": [
+    {
+      "source": "California Department of Financial Protection and Innovation (DFPI)",
+      "url": "https://dfpi.ca.gov",
+      "type": "Primary Regulatory Authority"
+    },
+    {
+      "source": "California Financial Code Division 9",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=FIN&division=9",
+      "type": "State Statute"
+    },
+    {
+      "source": "California Finance Code Section 22303-22304.5",
+      "citation": "Rate caps and loan regulations",
+      "type": "State Statute"
+    },
+    {
+      "source": "California Finance Code Section 22307.5",
+      "citation": "Prepayment penalty prohibition",
+      "type": "State Statute"
+    },
+    {
+      "source": "CarsDirect California Title Loan Analysis",
+      "url": "https://www.carsdirect.com/auto-loans/bad-credit-car-loan/getting-a-car-title-loan-in-california-pink-slip-collateral-loans",
+      "date": "April 2024",
+      "type": "Industry Analysis"
+    }
+  ]
+}

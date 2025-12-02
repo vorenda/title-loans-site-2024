@@ -1,0 +1,243 @@
+{
+  "state": "California",
+  "stateCode": "CA",
+  "totalCities": 5,
+  "generatedAt": "2025-12-02T00:00:00Z",
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "name": "Los Angeles",
+      "slug": "los-angeles-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "county": "Los Angeles County",
+      "countyName": "Los Angeles County",
+      "areaCode": "213",
+      "localPhone": "(213) 555-0123",
+      "population": 3900000,
+      "zipCodes": ["90001", "90012", "90015"],
+      "coordinates": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "localFacts": {
+        "landmarks": [
+          "Staples Center (Crypto.com Arena)",
+          "LAX Airport",
+          "Hollywood Sign",
+          "Griffith Observatory",
+          "Getty Center",
+          "Santa Monica Pier"
+        ],
+        "highways": [
+          "I-405 (San Diego Freeway)",
+          "I-10 (Santa Monica Freeway)",
+          "US-101 (Hollywood Freeway)",
+          "I-110 (Harbor Freeway)",
+          "I-5 (Golden State Freeway)"
+        ],
+        "majorExits": [
+          "I-405 Exit 52 (Venice Blvd)",
+          "I-10 Exit 17A (La Cienega Blvd)",
+          "US-101 Exit 160 (Highland Ave)"
+        ],
+        "neighboringCities": [
+          "Long Beach",
+          "Pasadena",
+          "Santa Monica",
+          "Glendale",
+          "Torrance",
+          "Redondo Beach"
+        ]
+      }
+    },
+    {
+      "id": "san-diego-ca",
+      "name": "San Diego",
+      "slug": "san-diego-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "county": "San Diego County",
+      "countyName": "San Diego County",
+      "areaCode": "619",
+      "localPhone": "(619) 555-0124",
+      "population": 1386000,
+      "zipCodes": ["92101", "92102", "92103"],
+      "coordinates": {
+        "latitude": 32.7157,
+        "longitude": -117.1611
+      },
+      "localFacts": {
+        "landmarks": [
+          "San Diego Zoo",
+          "Balboa Park",
+          "USS Midway Museum",
+          "San Diego Harbor",
+          "Torrey Pines State Park",
+          "SeaWorld San Diego"
+        ],
+        "highways": [
+          "I-5 (Pacific Coast Freeway)",
+          "I-8 (Junipero Serra Freeway)",
+          "US-101 (Pacific Highway)",
+          "CA-163 (Cabrillo Freeway)",
+          "I-15 (Escondido Freeway)"
+        ],
+        "majorExits": [
+          "I-5 Exit 18 (Harbor Dr)",
+          "I-8 Exit 0A (Sunset Cliffs)",
+          "CA-163 Exit 12 (Park Ave)"
+        ],
+        "neighboringCities": [
+          "Chula Vista",
+          "Oceanside",
+          "Escondido",
+          "Carlsbad",
+          "Encinitas",
+          "National City"
+        ]
+      }
+    },
+    {
+      "id": "san-jose-ca",
+      "name": "San Jose",
+      "slug": "san-jose-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "county": "Santa Clara County",
+      "countyName": "Santa Clara County",
+      "areaCode": "408",
+      "localPhone": "(408) 555-0125",
+      "population": 1021000,
+      "zipCodes": ["95101", "95102", "95103"],
+      "coordinates": {
+        "latitude": 37.3382,
+        "longitude": -121.8863
+      },
+      "localFacts": {
+        "landmarks": [
+          "San Jose State University",
+          "SAP Center",
+          "Tech Museum of Innovation",
+          "San Jose Cathedral Basilica",
+          "Happy Hollow Park & Zoo",
+          "Santana Row"
+        ],
+        "highways": [
+          "I-880 (Cypress Freeway)",
+          "I-280 (Junipero Serra Freeway)",
+          "US-101 (Bay Shore Freeway)",
+          "I-680 (Cabrillo Freeway)",
+          "CA-87 (Guadalupe Parkway)"
+        ],
+        "majorExits": [
+          "I-880 Exit 29 (Santa Clara St)",
+          "I-280 Exit 45 (Market St)",
+          "US-101 Exit 394 (Capitol Expressway)"
+        ],
+        "neighboringCities": [
+          "Sunnyvale",
+          "Cupertino",
+          "Fremont",
+          "Mountain View",
+          "Campbell",
+          "Santa Clara"
+        ]
+      }
+    },
+    {
+      "id": "fresno-ca",
+      "name": "Fresno",
+      "slug": "fresno-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "county": "Fresno County",
+      "countyName": "Fresno County",
+      "areaCode": "559",
+      "localPhone": "(559) 555-0126",
+      "population": 525010,
+      "zipCodes": ["93650", "93704", "93705"],
+      "coordinates": {
+        "latitude": 36.7469,
+        "longitude": -119.7725
+      },
+      "localFacts": {
+        "landmarks": [
+          "Forestiere Underground Gardens",
+          "Fresno Chaffee Zoo",
+          "Tower District",
+          "Fresno State University",
+          "Clovis Old Town",
+          "Shinzen Japanese Garden"
+        ],
+        "highways": [
+          "I-99 (Highway 99)",
+          "I-180 (Cedar Freeway)",
+          "CA-168 (to Shaver Lake)",
+          "CA-33 (Death Valley Highway)",
+          "CA-145"
+        ],
+        "majorExits": [
+          "I-99 Exit 131 (Herndon Ave)",
+          "I-99 Exit 127 (Shaw Ave)",
+          "I-180 Exit 14 (Olive Ave)"
+        ],
+        "neighboringCities": [
+          "Clovis",
+          "Reedley",
+          "Visalia",
+          "Tulare",
+          "Selma",
+          "Fowler"
+        ]
+      }
+    },
+    {
+      "id": "sacramento-ca",
+      "name": "Sacramento",
+      "slug": "sacramento-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "county": "Sacramento County",
+      "countyName": "Sacramento County",
+      "areaCode": "916",
+      "localPhone": "(916) 555-0127",
+      "population": 525404,
+      "zipCodes": ["95814", "95816", "95818"],
+      "coordinates": {
+        "latitude": 38.5816,
+        "longitude": -121.4944
+      },
+      "localFacts": {
+        "landmarks": [
+          "California State Capitol",
+          "Old Sacramento",
+          "American River Parkway",
+          "Golden 1 Center",
+          "Folsom Lake",
+          "State Railroad Museum"
+        ],
+        "highways": [
+          "I-5 (Golden State Freeway)",
+          "I-80 (Interstate 80)",
+          "US-50 (Folsom Blvd)",
+          "CA-99 (Highway 99)",
+          "I-305"
+        ],
+        "majorExits": [
+          "I-5 Exit 498 (Capitol Ave)",
+          "I-80 Exit 10 (J St)",
+          "US-50 Exit 8B (University Ave)"
+        ],
+        "neighboringCities": [
+          "Folsom",
+          "Citrus Heights",
+          "Rancho Cordova",
+          "Carmichael",
+          "Davis",
+          "Galt"
+        ]
+      }
+    }
+  ]
+}

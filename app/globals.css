@@ -1,26 +1,200 @@
 @import "tailwindcss";
 
+/* Custom CSS Variables */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --transition-smooth: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Forest Green Theme */
+  --forest-50: #f0f7f4;
+  --forest-100: #d9ebe3;
+  --forest-200: #b3d7c7;
+  --forest-300: #85bda5;
+  --forest-400: #5a9d81;
+  --forest-500: #3d8165;
+  --forest-600: #2d6750;
+  --forest-700: #265342;
+  --forest-800: #1a4d2e;
+  --forest-900: #163d25;
+
+  /* Gold Theme */
+  --gold-50: #fdf8ef;
+  --gold-100: #faefd9;
+  --gold-200: #f4ddb3;
+  --gold-300: #edc583;
+  --gold-400: #e4ab5e;
+  --gold-500: #d4a853;
+  --gold-600: #b8883a;
+  --gold-700: #946a31;
+  --gold-800: #7a562e;
+  --gold-900: #674829;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-forest-50: var(--forest-50);
+  --color-forest-100: var(--forest-100);
+  --color-forest-200: var(--forest-200);
+  --color-forest-300: var(--forest-300);
+  --color-forest-400: var(--forest-400);
+  --color-forest-500: var(--forest-500);
+  --color-forest-600: var(--forest-600);
+  --color-forest-700: var(--forest-700);
+  --color-forest-800: var(--forest-800);
+  --color-forest-900: var(--forest-900);
+
+  --color-gold-50: var(--gold-50);
+  --color-gold-100: var(--gold-100);
+  --color-gold-200: var(--gold-200);
+  --color-gold-300: var(--gold-300);
+  --color-gold-400: var(--gold-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+  --color-gold-700: var(--gold-700);
+  --color-gold-800: var(--gold-800);
+  --color-gold-900: var(--gold-900);
+
+  --font-display: 'Libre Baskerville', Georgia, serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Base Styles */
+body {
+  background: var(--color-bg);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+/* Hero Pattern Background */
+.hero-pattern {
+  background-image:
+    linear-gradient(30deg, rgba(212, 168, 83, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(212, 168, 83, 0.05) 87.5%),
+    linear-gradient(150deg, rgba(212, 168, 83, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(212, 168, 83, 0.05) 87.5%);
+  background-size: 80px 140px;
+}
+
+/* Header Styles */
+.site-header {
+  transition: transform var(--transition-smooth), background var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.site-header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 24px rgba(26, 77, 46, 0.08);
+}
+
+/* Card Hover Effects */
+.service-card, .city-card {
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.service-card:hover, .city-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(26, 77, 46, 0.12);
+}
+
+/* Trust Badge Animations */
+.trust-badge {
+  transition: transform var(--transition-smooth);
+}
+
+.trust-badge:hover {
+  transform: translateY(-4px);
+}
+
+/* Button Styles */
+.btn {
+  transition: all var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* FAQ Accordion */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 500px;
+}
+
+.faq-question::after {
+  content: '+';
+  transition: transform var(--transition-smooth);
+}
+
+.faq-item.open .faq-question::after {
+  transform: rotate(45deg);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  transform: translateX(100%);
+  transition: transform var(--transition-smooth);
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+/* Reveal Animation */
+.reveal-element {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.reveal-element:nth-child(1) { animation-delay: 0.1s; }
+.reveal-element:nth-child(2) { animation-delay: 0.2s; }
+.reveal-element:nth-child(3) { animation-delay: 0.3s; }
+.reveal-element:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  .reveal-element {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--forest-50);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--forest-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--forest-500);
 }

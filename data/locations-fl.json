@@ -1,0 +1,243 @@
+{
+  "state": "Florida",
+  "stateCode": "FL",
+  "totalCities": 5,
+  "generatedAt": "2025-12-02T00:00:00Z",
+  "locations": [
+    {
+      "id": "miami-fl",
+      "name": "Miami",
+      "slug": "miami-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "county": "Miami-Dade County",
+      "countyName": "Miami-Dade County",
+      "areaCode": "305",
+      "localPhone": "(305) 555-0128",
+      "population": 467963,
+      "zipCodes": ["33101", "33102", "33103"],
+      "coordinates": {
+        "latitude": 25.7617,
+        "longitude": -80.1918
+      },
+      "localFacts": {
+        "landmarks": [
+          "Miami Seaquarium",
+          "Wynwood Walls",
+          "American Airlines Arena",
+          "Bayside Marketplace",
+          "Vizcaya Museum",
+          "Art Deco Historic District"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "I-395 (Expressway)",
+          "US-1 (US Route 1)",
+          "FL-826 (Palmetto Expressway)",
+          "FL-836 (Dolphin Expressway)"
+        ],
+        "majorExits": [
+          "I-95 Exit 16 (NE 79th St)",
+          "I-395 Exit 2B (Biscayne Blvd)",
+          "US-1 Exit 8 (SW 8th St)"
+        ],
+        "neighboringCities": [
+          "Coral Gables",
+          "Hialeah",
+          "Homestead",
+          "Miami Beach",
+          "Aventura",
+          "Doral"
+        ]
+      }
+    },
+    {
+      "id": "jacksonville-fl",
+      "name": "Jacksonville",
+      "slug": "jacksonville-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "county": "Duval County",
+      "countyName": "Duval County",
+      "areaCode": "904",
+      "localPhone": "(904) 555-0129",
+      "population": 916270,
+      "zipCodes": ["32202", "32204", "32205"],
+      "coordinates": {
+        "latitude": 30.3322,
+        "longitude": -81.6557
+      },
+      "localFacts": {
+        "landmarks": [
+          "TIAA Bank Field (Jaguars Stadium)",
+          "St. Johns River",
+          "Cummer Museum of Art",
+          "Jacksonville Landing",
+          "Riverside Neighborhood",
+          "Museum of Science & History (MOSH)"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "I-10 (Interstate 10)",
+          "I-295 (Inner Loop Expressway)",
+          "US-1 (US Route 1)",
+          "FL-9A (Mathews Bridge)"
+        ],
+        "majorExits": [
+          "I-95 Exit 362 (Downtown)",
+          "I-10 Exit 345 (Downtown)",
+          "I-295 Exit 23 (Riverside Ave)"
+        ],
+        "neighboringCities": [
+          "Jacksonville Beach",
+          "Atlantic Beach",
+          "Neptune Beach",
+          "Orange Park",
+          "Baldwin",
+          "Clay County"
+        ]
+      }
+    },
+    {
+      "id": "tampa-fl",
+      "name": "Tampa",
+      "slug": "tampa-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "county": "Hillsborough County",
+      "countyName": "Hillsborough County",
+      "areaCode": "813",
+      "localPhone": "(813) 555-0130",
+      "population": 399700,
+      "zipCodes": ["33602", "33603", "33604"],
+      "coordinates": {
+        "latitude": 27.9506,
+        "longitude": -82.4580
+      },
+      "localFacts": {
+        "landmarks": [
+          "Amalie Arena",
+          "Busch Gardens Tampa Bay",
+          "Ybor City Historic District",
+          "Florida Aquarium",
+          "Tampa Convention Center",
+          "Curtis Hixon Park"
+        ],
+        "highways": [
+          "I-75 (Interstate 75)",
+          "I-4 (Interstate 4)",
+          "US-41 (US Route 41)",
+          "FL-92 (Hillsborough Ave)",
+          "I-275 (Tampa Bay Expressway)"
+        ],
+        "majorExits": [
+          "I-75 Exit 260 (Ybor City)",
+          "I-4 Exit 41B (Central Ave)",
+          "I-275 Exit 45A (Downtown)"
+        ],
+        "neighboringCities": [
+          "St. Petersburg",
+          "Clearwater",
+          "Largo",
+          "Sarasota",
+          "Lakeland",
+          "Valrico"
+        ]
+      }
+    },
+    {
+      "id": "orlando-fl",
+      "name": "Orlando",
+      "slug": "orlando-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "county": "Orange County",
+      "countyName": "Orange County",
+      "areaCode": "407",
+      "localPhone": "(407) 555-0131",
+      "population": 308063,
+      "zipCodes": ["32801", "32802", "32803"],
+      "coordinates": {
+        "latitude": 28.5421,
+        "longitude": -81.3774
+      },
+      "localFacts": {
+        "landmarks": [
+          "Walt Disney World Resort",
+          "Universal Studios Orlando",
+          "Lake Eustis",
+          "Dr. Phillips Center for Performing Arts",
+          "Orlando Science Center",
+          "International Drive"
+        ],
+        "highways": [
+          "I-4 (Interstate 4)",
+          "FL-408 (East-West Expressway)",
+          "FL-417 (Central Florida Greeneway)",
+          "US-17/92 (Orange Blossom Trail)",
+          "FL-527 (Osceola Parkway)"
+        ],
+        "majorExits": [
+          "I-4 Exit 67 (Downtown Orlando)",
+          "I-4 Exit 75A (Sand Lake Rd)",
+          "I-4 Exit 88 (Universal Blvd)"
+        ],
+        "neighboringCities": [
+          "Kissimmee",
+          "Winter Park",
+          "Altamonte Springs",
+          "Sanford",
+          "Ocoee",
+          "Windermere"
+        ]
+      }
+    },
+    {
+      "id": "fort-lauderdale-fl",
+      "name": "Fort Lauderdale",
+      "slug": "fort-lauderdale-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "county": "Broward County",
+      "countyName": "Broward County",
+      "areaCode": "954",
+      "localPhone": "(954) 555-0132",
+      "population": 182437,
+      "zipCodes": ["33301", "33302", "33303"],
+      "coordinates": {
+        "latitude": 26.1224,
+        "longitude": -80.1373
+      },
+      "localFacts": {
+        "landmarks": [
+          "Port of Fort Lauderdale",
+          "Riverwalk Arts & Entertainment District",
+          "Broward Center for the Performing Arts",
+          "Hugh Taylor Birch State Park",
+          "Florida Atlantic University",
+          "Las Olas Boulevard"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "US-1 (US Route 1)",
+          "Florida's Turnpike",
+          "FL-838 (Port Everglades Expressway)",
+          "FL-814 (Commercial Blvd)"
+        ],
+        "majorExits": [
+          "I-95 Exit 32 (Las Olas Blvd)",
+          "I-95 Exit 31 (SE 17th St)",
+          "US-1 Exit (Sunrise Blvd)"
+        ],
+        "neighboringCities": [
+          "Hollywood",
+          "Deerfield Beach",
+          "Pompano Beach",
+          "Hallandale Beach",
+          "Plantation",
+          "Coral Springs"
+        ]
+      }
+    }
+  ]
+}

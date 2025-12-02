@@ -1,0 +1,851 @@
+{
+  "mode": "national",
+  "serviceArea": {
+    "name": "California & Florida",
+    "type": "state",
+    "states": ["CA", "FL"]
+  },
+  "totalLocations": 10,
+  "generatedAt": "2025-12-02T00:00:00Z",
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "name": "Los Angeles",
+      "slug": "los-angeles-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 3900000,
+      "countyName": "Los Angeles County",
+      "localAreaCode": "213",
+      "zipCodeRange": "90001-90398",
+      "coordinates": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "localFacts": {
+        "landmarks": [
+          "Staples Center (Crypto.com Arena)",
+          "LAX Airport",
+          "Hollywood Sign",
+          "Griffith Observatory",
+          "Getty Center",
+          "Santa Monica Pier"
+        ],
+        "highways": [
+          "I-405 (San Diego Freeway)",
+          "I-10 (Santa Monica Freeway)",
+          "US-101 (Hollywood Freeway)",
+          "I-110 (Harbor Freeway)",
+          "I-5 (Golden State Freeway)"
+        ],
+        "majorExits": [
+          "I-405 Exit 52 (Venice Blvd)",
+          "I-10 Exit 17A (La Cienega Blvd)",
+          "US-101 Exit 160 (Highland Ave)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Los Angeles",
+          "Hollywood",
+          "West Hollywood",
+          "Beverly Hills",
+          "Santa Monica"
+        ],
+        "neighboringTowns": [
+          "Long Beach",
+          "Pasadena",
+          "Santa Monica",
+          "Glendale",
+          "Torrance",
+          "Redondo Beach",
+          "Culver City",
+          "Burbank"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 0,
+        "neighbors": [
+          {
+            "id": "san-jose-ca",
+            "name": "San Jose",
+            "slug": "san-jose-ca",
+            "distanceMiles": 334
+          },
+          {
+            "id": "fresno-ca",
+            "name": "Fresno",
+            "slug": "fresno-ca",
+            "distanceMiles": 217
+          },
+          {
+            "id": "sacramento-ca",
+            "name": "Sacramento",
+            "slug": "sacramento-ca",
+            "distanceMiles": 382
+          },
+          {
+            "id": "san-diego-ca",
+            "name": "San Diego",
+            "slug": "san-diego-ca",
+            "distanceMiles": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": "san-diego-ca",
+      "name": "San Diego",
+      "slug": "san-diego-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 1386000,
+      "countyName": "San Diego County",
+      "localAreaCode": "619",
+      "zipCodeRange": "92101-92199",
+      "coordinates": {
+        "latitude": 32.7157,
+        "longitude": -117.1611
+      },
+      "localFacts": {
+        "landmarks": [
+          "San Diego Zoo",
+          "Balboa Park",
+          "USS Midway Museum",
+          "San Diego Harbor",
+          "Torrey Pines State Park",
+          "SeaWorld San Diego"
+        ],
+        "highways": [
+          "I-5 (Pacific Coast Freeway)",
+          "I-8 (Junipero Serra Freeway)",
+          "US-101 (Pacific Highway)",
+          "CA-163 (Cabrillo Freeway)",
+          "I-15 (Escondido Freeway)"
+        ],
+        "majorExits": [
+          "I-5 Exit 18 (Harbor Dr)",
+          "I-8 Exit 0A (Sunset Cliffs)",
+          "CA-163 Exit 12 (Park Ave)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown San Diego",
+          "Gaslamp Quarter",
+          "Mission Valley",
+          "Pacific Beach",
+          "La Jolla"
+        ],
+        "neighboringTowns": [
+          "Chula Vista",
+          "Oceanside",
+          "Escondido",
+          "Carlsbad",
+          "Encinitas",
+          "National City",
+          "Imperial Beach",
+          "Coronado"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 1,
+        "neighbors": [
+          {
+            "id": "los-angeles-ca",
+            "name": "Los Angeles",
+            "slug": "los-angeles-ca",
+            "distanceMiles": 120
+          },
+          {
+            "id": "fresno-ca",
+            "name": "Fresno",
+            "slug": "fresno-ca",
+            "distanceMiles": 287
+          },
+          {
+            "id": "san-jose-ca",
+            "name": "San Jose",
+            "slug": "san-jose-ca",
+            "distanceMiles": 416
+          },
+          {
+            "id": "sacramento-ca",
+            "name": "Sacramento",
+            "slug": "sacramento-ca",
+            "distanceMiles": 502
+          }
+        ]
+      }
+    },
+    {
+      "id": "san-jose-ca",
+      "name": "San Jose",
+      "slug": "san-jose-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 1021000,
+      "countyName": "Santa Clara County",
+      "localAreaCode": "408",
+      "zipCodeRange": "95101-95199",
+      "coordinates": {
+        "latitude": 37.3382,
+        "longitude": -121.8863
+      },
+      "localFacts": {
+        "landmarks": [
+          "San Jose State University",
+          "SAP Center",
+          "Tech Museum of Innovation",
+          "San Jose Cathedral Basilica",
+          "Happy Hollow Park & Zoo",
+          "Santana Row"
+        ],
+        "highways": [
+          "I-880 (Cypress Freeway)",
+          "I-280 (Junipero Serra Freeway)",
+          "US-101 (Bay Shore Freeway)",
+          "I-680 (Cabrillo Freeway)",
+          "CA-87 (Guadalupe Parkway)"
+        ],
+        "majorExits": [
+          "I-880 Exit 29 (Santa Clara St)",
+          "I-280 Exit 45 (Market St)",
+          "US-101 Exit 394 (Capitol Expressway)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown San Jose",
+          "Willow Glen",
+          "Los Gatos",
+          "Palo Alto",
+          "Mountain View"
+        ],
+        "neighboringTowns": [
+          "Sunnyvale",
+          "Cupertino",
+          "Fremont",
+          "Mountain View",
+          "Campbell",
+          "Santa Clara",
+          "Los Gatos",
+          "Milpitas"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 2,
+        "neighbors": [
+          {
+            "id": "sacramento-ca",
+            "name": "Sacramento",
+            "slug": "sacramento-ca",
+            "distanceMiles": 168
+          },
+          {
+            "id": "fresno-ca",
+            "name": "Fresno",
+            "slug": "fresno-ca",
+            "distanceMiles": 148
+          },
+          {
+            "id": "los-angeles-ca",
+            "name": "Los Angeles",
+            "slug": "los-angeles-ca",
+            "distanceMiles": 334
+          },
+          {
+            "id": "san-diego-ca",
+            "name": "San Diego",
+            "slug": "san-diego-ca",
+            "distanceMiles": 416
+          }
+        ]
+      }
+    },
+    {
+      "id": "fresno-ca",
+      "name": "Fresno",
+      "slug": "fresno-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 525010,
+      "countyName": "Fresno County",
+      "localAreaCode": "559",
+      "zipCodeRange": "93650-93799",
+      "coordinates": {
+        "latitude": 36.7469,
+        "longitude": -119.7725
+      },
+      "localFacts": {
+        "landmarks": [
+          "Forestiere Underground Gardens",
+          "Fresno Chaffee Zoo",
+          "Tower District",
+          "Fresno State University",
+          "Clovis Old Town",
+          "Shinzen Japanese Garden"
+        ],
+        "highways": [
+          "I-99 (Highway 99)",
+          "I-180 (Cedar Freeway)",
+          "CA-168 (to Shaver Lake)",
+          "CA-33 (Death Valley Highway)",
+          "CA-145"
+        ],
+        "majorExits": [
+          "I-99 Exit 131 (Herndon Ave)",
+          "I-99 Exit 127 (Shaw Ave)",
+          "I-180 Exit 14 (Olive Ave)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Fresno",
+          "Tower District",
+          "River Park",
+          "Clovis Old Town"
+        ],
+        "neighboringTowns": [
+          "Clovis",
+          "Reedley",
+          "Visalia",
+          "Tulare",
+          "Selma",
+          "Fowler",
+          "Sanger",
+          "Dinuba"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 3,
+        "neighbors": [
+          {
+            "id": "san-jose-ca",
+            "name": "San Jose",
+            "slug": "san-jose-ca",
+            "distanceMiles": 148
+          },
+          {
+            "id": "sacramento-ca",
+            "name": "Sacramento",
+            "slug": "sacramento-ca",
+            "distanceMiles": 197
+          },
+          {
+            "id": "los-angeles-ca",
+            "name": "Los Angeles",
+            "slug": "los-angeles-ca",
+            "distanceMiles": 217
+          },
+          {
+            "id": "san-diego-ca",
+            "name": "San Diego",
+            "slug": "san-diego-ca",
+            "distanceMiles": 287
+          }
+        ]
+      }
+    },
+    {
+      "id": "sacramento-ca",
+      "name": "Sacramento",
+      "slug": "sacramento-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 525404,
+      "countyName": "Sacramento County",
+      "localAreaCode": "916",
+      "zipCodeRange": "95814-95899",
+      "coordinates": {
+        "latitude": 38.5816,
+        "longitude": -121.4944
+      },
+      "localFacts": {
+        "landmarks": [
+          "California State Capitol",
+          "Old Sacramento",
+          "American River Parkway",
+          "Golden 1 Center",
+          "Folsom Lake",
+          "State Railroad Museum"
+        ],
+        "highways": [
+          "I-5 (Golden State Freeway)",
+          "I-80 (Interstate 80)",
+          "US-50 (Folsom Blvd)",
+          "CA-99 (Highway 99)",
+          "I-305"
+        ],
+        "majorExits": [
+          "I-5 Exit 498 (Capitol Ave)",
+          "I-80 Exit 10 (J St)",
+          "US-50 Exit 8B (University Ave)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Sacramento",
+          "Old Town Sacramento",
+          "Midtown",
+          "Land Park",
+          "Folsom"
+        ],
+        "neighboringTowns": [
+          "Folsom",
+          "Citrus Heights",
+          "Rancho Cordova",
+          "Carmichael",
+          "Davis",
+          "Galt",
+          "Elk Grove",
+          "Lodi"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 4,
+        "neighbors": [
+          {
+            "id": "fresno-ca",
+            "name": "Fresno",
+            "slug": "fresno-ca",
+            "distanceMiles": 197
+          },
+          {
+            "id": "san-jose-ca",
+            "name": "San Jose",
+            "slug": "san-jose-ca",
+            "distanceMiles": 168
+          },
+          {
+            "id": "los-angeles-ca",
+            "name": "Los Angeles",
+            "slug": "los-angeles-ca",
+            "distanceMiles": 382
+          },
+          {
+            "id": "san-diego-ca",
+            "name": "San Diego",
+            "slug": "san-diego-ca",
+            "distanceMiles": 502
+          }
+        ]
+      }
+    },
+    {
+      "id": "miami-fl",
+      "name": "Miami",
+      "slug": "miami-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 467963,
+      "countyName": "Miami-Dade County",
+      "localAreaCode": "305",
+      "zipCodeRange": "33101-33199",
+      "coordinates": {
+        "latitude": 25.7617,
+        "longitude": -80.1918
+      },
+      "localFacts": {
+        "landmarks": [
+          "Miami Seaquarium",
+          "Wynwood Walls",
+          "American Airlines Arena",
+          "Bayside Marketplace",
+          "Vizcaya Museum",
+          "Art Deco Historic District"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "I-395 (Expressway)",
+          "US-1 (US Route 1)",
+          "FL-826 (Palmetto Expressway)",
+          "FL-836 (Dolphin Expressway)"
+        ],
+        "majorExits": [
+          "I-95 Exit 16 (NE 79th St)",
+          "I-395 Exit 2B (Biscayne Blvd)",
+          "US-1 Exit 8 (SW 8th St)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Miami",
+          "Wynwood Arts District",
+          "Brickell",
+          "Miami Beach",
+          "Little Havana"
+        ],
+        "neighboringTowns": [
+          "Coral Gables",
+          "Hialeah",
+          "Homestead",
+          "Miami Beach",
+          "Aventura",
+          "Doral",
+          "Miami Lakes",
+          "Kendall"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 0,
+        "neighbors": [
+          {
+            "id": "fort-lauderdale-fl",
+            "name": "Fort Lauderdale",
+            "slug": "fort-lauderdale-fl",
+            "distanceMiles": 28
+          },
+          {
+            "id": "tampa-fl",
+            "name": "Tampa",
+            "slug": "tampa-fl",
+            "distanceMiles": 217
+          },
+          {
+            "id": "orlando-fl",
+            "name": "Orlando",
+            "slug": "orlando-fl",
+            "distanceMiles": 235
+          },
+          {
+            "id": "jacksonville-fl",
+            "name": "Jacksonville",
+            "slug": "jacksonville-fl",
+            "distanceMiles": 336
+          }
+        ]
+      }
+    },
+    {
+      "id": "jacksonville-fl",
+      "name": "Jacksonville",
+      "slug": "jacksonville-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 916270,
+      "countyName": "Duval County",
+      "localAreaCode": "904",
+      "zipCodeRange": "32202-32299",
+      "coordinates": {
+        "latitude": 30.3322,
+        "longitude": -81.6557
+      },
+      "localFacts": {
+        "landmarks": [
+          "TIAA Bank Field (Jaguars Stadium)",
+          "St. Johns River",
+          "Cummer Museum of Art",
+          "Jacksonville Landing",
+          "Riverside Neighborhood",
+          "Museum of Science & History (MOSH)"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "I-10 (Interstate 10)",
+          "I-295 (Inner Loop Expressway)",
+          "US-1 (US Route 1)",
+          "FL-9A (Mathews Bridge)"
+        ],
+        "majorExits": [
+          "I-95 Exit 362 (Downtown)",
+          "I-10 Exit 345 (Downtown)",
+          "I-295 Exit 23 (Riverside Ave)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Jacksonville",
+          "Riverside",
+          "San Marco",
+          "Five Points",
+          "Jacksonville Beach"
+        ],
+        "neighboringTowns": [
+          "Jacksonville Beach",
+          "Atlantic Beach",
+          "Neptune Beach",
+          "Orange Park",
+          "Baldwin",
+          "Clay County",
+          "Ponte Vedra",
+          "Amelia Island"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 1,
+        "neighbors": [
+          {
+            "id": "miami-fl",
+            "name": "Miami",
+            "slug": "miami-fl",
+            "distanceMiles": 336
+          },
+          {
+            "id": "orlando-fl",
+            "name": "Orlando",
+            "slug": "orlando-fl",
+            "distanceMiles": 140
+          },
+          {
+            "id": "tampa-fl",
+            "name": "Tampa",
+            "slug": "tampa-fl",
+            "distanceMiles": 176
+          },
+          {
+            "id": "fort-lauderdale-fl",
+            "name": "Fort Lauderdale",
+            "slug": "fort-lauderdale-fl",
+            "distanceMiles": 362
+          }
+        ]
+      }
+    },
+    {
+      "id": "tampa-fl",
+      "name": "Tampa",
+      "slug": "tampa-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 399700,
+      "countyName": "Hillsborough County",
+      "localAreaCode": "813",
+      "zipCodeRange": "33602-33699",
+      "coordinates": {
+        "latitude": 27.9506,
+        "longitude": -82.4580
+      },
+      "localFacts": {
+        "landmarks": [
+          "Amalie Arena",
+          "Busch Gardens Tampa Bay",
+          "Ybor City Historic District",
+          "Florida Aquarium",
+          "Tampa Convention Center",
+          "Curtis Hixon Park"
+        ],
+        "highways": [
+          "I-75 (Interstate 75)",
+          "I-4 (Interstate 4)",
+          "US-41 (US Route 41)",
+          "FL-92 (Hillsborough Ave)",
+          "I-275 (Tampa Bay Expressway)"
+        ],
+        "majorExits": [
+          "I-75 Exit 260 (Ybor City)",
+          "I-4 Exit 41B (Central Ave)",
+          "I-275 Exit 45A (Downtown)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Tampa",
+          "Ybor City",
+          "Hyde Park",
+          "SoHo District",
+          "Channelside"
+        ],
+        "neighboringTowns": [
+          "St. Petersburg",
+          "Clearwater",
+          "Largo",
+          "Sarasota",
+          "Lakeland",
+          "Valrico",
+          "Brandon",
+          "Wesley Chapel"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 2,
+        "neighbors": [
+          {
+            "id": "orlando-fl",
+            "name": "Orlando",
+            "slug": "orlando-fl",
+            "distanceMiles": 85
+          },
+          {
+            "id": "jacksonville-fl",
+            "name": "Jacksonville",
+            "slug": "jacksonville-fl",
+            "distanceMiles": 176
+          },
+          {
+            "id": "miami-fl",
+            "name": "Miami",
+            "slug": "miami-fl",
+            "distanceMiles": 217
+          },
+          {
+            "id": "fort-lauderdale-fl",
+            "name": "Fort Lauderdale",
+            "slug": "fort-lauderdale-fl",
+            "distanceMiles": 189
+          }
+        ]
+      }
+    },
+    {
+      "id": "orlando-fl",
+      "name": "Orlando",
+      "slug": "orlando-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 308063,
+      "countyName": "Orange County",
+      "localAreaCode": "407",
+      "zipCodeRange": "32801-32899",
+      "coordinates": {
+        "latitude": 28.5421,
+        "longitude": -81.3774
+      },
+      "localFacts": {
+        "landmarks": [
+          "Walt Disney World Resort",
+          "Universal Studios Orlando",
+          "Lake Eustis",
+          "Dr. Phillips Center for Performing Arts",
+          "Orlando Science Center",
+          "International Drive"
+        ],
+        "highways": [
+          "I-4 (Interstate 4)",
+          "FL-408 (East-West Expressway)",
+          "FL-417 (Central Florida Greeneway)",
+          "US-17/92 (Orange Blossom Trail)",
+          "FL-527 (Osceola Parkway)"
+        ],
+        "majorExits": [
+          "I-4 Exit 67 (Downtown Orlando)",
+          "I-4 Exit 75A (Sand Lake Rd)",
+          "I-4 Exit 88 (Universal Blvd)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Orlando",
+          "Theme Parks District",
+          "International Drive",
+          "Downtown Disney",
+          "Winter Park"
+        ],
+        "neighboringTowns": [
+          "Kissimmee",
+          "Winter Park",
+          "Altamonte Springs",
+          "Sanford",
+          "Ocoee",
+          "Windermere",
+          "Casselberry",
+          "Maitland"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 3,
+        "neighbors": [
+          {
+            "id": "tampa-fl",
+            "name": "Tampa",
+            "slug": "tampa-fl",
+            "distanceMiles": 85
+          },
+          {
+            "id": "jacksonville-fl",
+            "name": "Jacksonville",
+            "slug": "jacksonville-fl",
+            "distanceMiles": 140
+          },
+          {
+            "id": "fort-lauderdale-fl",
+            "name": "Fort Lauderdale",
+            "slug": "fort-lauderdale-fl",
+            "distanceMiles": 163
+          },
+          {
+            "id": "miami-fl",
+            "name": "Miami",
+            "slug": "miami-fl",
+            "distanceMiles": 235
+          }
+        ]
+      }
+    },
+    {
+      "id": "fort-lauderdale-fl",
+      "name": "Fort Lauderdale",
+      "slug": "fort-lauderdale-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 182437,
+      "countyName": "Broward County",
+      "localAreaCode": "954",
+      "zipCodeRange": "33301-33399",
+      "coordinates": {
+        "latitude": 26.1224,
+        "longitude": -80.1373
+      },
+      "localFacts": {
+        "landmarks": [
+          "Port of Fort Lauderdale",
+          "Riverwalk Arts & Entertainment District",
+          "Broward Center for the Performing Arts",
+          "Hugh Taylor Birch State Park",
+          "Florida Atlantic University",
+          "Las Olas Boulevard"
+        ],
+        "highways": [
+          "I-95 (Interstate 95)",
+          "US-1 (US Route 1)",
+          "Florida's Turnpike",
+          "FL-838 (Port Everglades Expressway)",
+          "FL-814 (Commercial Blvd)"
+        ],
+        "majorExits": [
+          "I-95 Exit 32 (Las Olas Blvd)",
+          "I-95 Exit 31 (SE 17th St)",
+          "US-1 Exit (Sunrise Blvd)"
+        ],
+        "nearbyBusinessDistricts": [
+          "Downtown Fort Lauderdale",
+          "Las Olas District",
+          "Riverwalk",
+          "Port Everglades",
+          "Beach District"
+        ],
+        "neighboringTowns": [
+          "Hollywood",
+          "Deerfield Beach",
+          "Pompano Beach",
+          "Hallandale Beach",
+          "Plantation",
+          "Coral Springs",
+          "Sunrise",
+          "Coconut Creek"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 4,
+        "neighbors": [
+          {
+            "id": "miami-fl",
+            "name": "Miami",
+            "slug": "miami-fl",
+            "distanceMiles": 28
+          },
+          {
+            "id": "orlando-fl",
+            "name": "Orlando",
+            "slug": "orlando-fl",
+            "distanceMiles": 163
+          },
+          {
+            "id": "tampa-fl",
+            "name": "Tampa",
+            "slug": "tampa-fl",
+            "distanceMiles": 189
+          },
+          {
+            "id": "jacksonville-fl",
+            "name": "Jacksonville",
+            "slug": "jacksonville-fl",
+            "distanceMiles": 362
+          }
+        ]
+      }
+    }
+  ]
+}
